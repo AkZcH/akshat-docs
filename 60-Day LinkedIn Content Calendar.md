@@ -2,7 +2,8 @@
 
 **Cadence:** 5 posts per week  
 **Goal:** Build technical credibility, attract engineers and hiring managers, and develop a recognizable voice in infrastructure engineering.
-[ChatGPT Link](https://chatgpt.com/c/6ae01b2d-df48-83ee-a937-7b7993bc53c8?src=history_search)
+[ChatGPT Link 1](https://chatgpt.com/c/6ae01b2d-df48-83ee-a937-7b7993bc53c8?src=history_search)
+[ChatGPT Link 2](https://chatgpt.com/c/6ae0190e-6070-83ee-ad8d-3cd3f3f35b10?src=history_search)
 ## WEEK 1: Establish your engineering identity
 
 ### Day 1 | Your engineering identity

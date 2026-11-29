@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Books for CS Fundamentals.md",
+                "file": "LinkedIn Content Calendar Obsidian.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Books for CS Fundamentals"
+              "title": "LinkedIn Content Calendar Obsidian"
             }
           }
         ]
@@ -176,24 +176,25 @@
   },
   "active": "74de65b30eec13fe",
   "lastOpenFiles": [
-    "README.md",
-    "Cracked Engineer Study Material.md",
-    "CUDA.md",
-    "GPUs & LLMs.md",
-    "Harness Engineering.md",
-    "How Top Software Engineers Stay Ahead in the AI Era.md",
-    "Linux Commands.md",
-    "Linux file system questions.md",
-    "NVIDIA.md",
-    "papa train ticket.md",
-    "Postmortems to read.md",
-    "Untitled.md",
-    "Test Questions.md",
     "60-Day LinkedIn Content Calendar.md",
+    "LinkedIn Content Calendar Obsidian.md",
     "Career/Resources/AI Engineering Resources.md",
+    "Test Questions.md",
+    "Untitled.md",
+    "Postmortems to read.md",
+    "NVIDIA.md",
+    "Linux file system questions.md",
+    "Linux Commands.md",
+    "How Top Software Engineers Stay Ahead in the AI Era.md",
+    "Harness Engineering.md",
+    "GPUs & LLMs.md",
+    "CUDA.md",
+    "Cracked Engineer Study Material.md",
+    "Books for CS Fundamentals.md",
+    "README.md",
+    "papa train ticket.md",
     "AI Infra Chats.md",
     "Career/Buzzwords.md",
-    "Books for CS Fundamentals.md",
     "Prompts.md",
     "System Design/System Design Resources.md",
     "Security Engineering.md",
@@ -201,7 +202,6 @@
     "System Design/AI System Design.md",
     "AI Infrastructure/Untitled 1.md",
     "AI Infrastructure/AI Infrastructure Roadmap - Resource Library.md",
-    "AI Infrastructure/AI Infrastructure Roadmap - Complete Resources.md",
     "Learning",
     "Pasted image 20261112200803.png",
     "Untitled",
