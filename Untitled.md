@@ -1,0 +1,3 @@
+“Oh my god, SRE is just watching dashboards and restarting pods.”
+
+It’s only “just monitoring,” Shanaya, until your service goes down at 3 AM and you’re the one expected to figure out why. You think your ancestors were born knowing Kubernetes, Linux internals, distributed systems and incident response? Don’t disrespect infrastructure engineering just because you don’t understand what happens underneath the application.

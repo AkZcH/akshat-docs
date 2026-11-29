@@ -1,0 +1,13 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "Minimal",
+  "interfaceFontFamily": "Inter",
+  "textFontFamily": "Inter",
+  "monospaceFontFamily": "JetBrainsMono Nerd Font Mono",
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "anthropic"
+  ],
+  "accentColor": "#00a6ff",
+  "showRibbon": true
+}

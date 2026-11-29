@@ -1,0 +1,3 @@
+- The Agent Loop- plan -> act -> observe -> repeat
+- the Model layer & Routing
+- 

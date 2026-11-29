@@ -1,0 +1,106 @@
+/* Anthropic-inspired research notes */
+
+body {
+  --font-text: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-monospace: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --font-text-size: 17px;
+  --line-height-normal: 1.75;
+  --file-line-width: 10px;
+  /* --line-width: 100%;
+  --line-width-wide: 100%;
+  --max-width: 100%; */
+
+  --h1-size: 2.4em;
+  --h1-weight: 650;
+  --h1-line-height: 1.1;
+  --h2-size: 1.65em;
+  --h2-weight: 650;
+  --h3-size: 1.25em;
+  --h3-weight: 600;
+
+  --blockquote-border-thickness: 3px;
+  --blockquote-color: var(--text-muted);
+}
+
+body.theme-light {
+  --link-color: #c85c3d;
+  --link-color-hover: #a8502f;
+  --link-external-color: #c85c3d;
+  --link-external-color-hover: #a8502f;
+  --blockquote-border-color: #d97757;
+
+  /* Code */
+  --code-background: #efece5;
+  --code-normal: #171716;
+  --code-comment: #87867f;
+  --code-function: #a8502f;
+  --code-keyword: #c85c3d;
+  --code-string: #7a5c45;
+  --code-number: #8b5e3c;
+  --code-operator: #5e5d59;
+  --code-property: #8a4f3d;
+  --code-tag: #a8502f;
+  --code-value: #7a5c45;
+}
+
+body.theme-dark {
+  --link-color: #e8906f;
+  --link-color-hover: #f0a888;
+  --link-external-color: #e8906f;
+  --link-external-color-hover: #f0a888;
+  --blockquote-border-color: #d97757;
+
+  --code-background: #30302e;
+}
+
+/* Code blocks */
+.markdown-preview-view pre,
+.markdown-source-view.mod-cm6 .cm-preview-code-block {
+  background-color: #efece5;
+  border: 1px solid #ddd7cd;
+  border-radius: 10px;
+}
+
+.markdown-preview-view pre code {
+  color: #171716;
+  background: transparent;
+}
+
+/* Inline code */
+.markdown-preview-view code,
+.markdown-source-view.mod-cm6 .cm-inline-code {
+  background-color: #efece5;
+  color: #171716;
+  border-radius: 5px;
+  padding: 0.15em 0.35em;
+}
+
+/* Syntax highlighting inside code blocks */
+.markdown-preview-view pre code .token,
+.markdown-preview-view pre code span {
+  color: #171716;
+}
+
+/* Things with no variable, so they need selectors */
+.markdown-preview-view h1,
+.markdown-source-view .cm-header-1,
+.inline-title {
+  letter-spacing: -0.035em;
+}
+
+.markdown-preview-view h2,
+.markdown-source-view .cm-header-2 {
+  letter-spacing: -0.025em;
+}
+
+.markdown-preview-view h2 {
+  margin-top: 2em;
+}
+
+.markdown-preview-view blockquote {
+  padding-left: 1.2em;
+}
+
+.markdown-preview-view pre {
+  border-radius: 10px;
+}

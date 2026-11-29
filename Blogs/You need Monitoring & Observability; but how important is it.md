@@ -1,0 +1,1 @@
+Since I have exploring cloud infrastructure & Distributed Systems, I realized how important is it to measure and monitor stuff- maintain dashboards, have structured logging, etc. The reason is quite simple  and straightforward- if something breaks, we can check the logs and the dashboards for the stuff that went wrong. 
