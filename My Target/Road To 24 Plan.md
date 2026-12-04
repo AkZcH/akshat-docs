@@ -132,7 +132,6 @@ Learn:
 - GPU architecture and CUDA fundamentals
 - LLM inference
 - KV caching
-    
 - Continuous batching
     
 - Quantization
